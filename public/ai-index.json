@@ -1,0 +1,90 @@
+{
+  "schema": "ai-index/v2",
+  "name": "Metti Law Firm",
+  "legalName": "Metti Tadele Law Firm",
+  "type": "LegalService",
+  "url": "https://www.mettita.com",
+  "location": {
+    "city": "Addis Ababa",
+    "country": "Ethiopia",
+    "region": "ET-AA",
+    "address": "Bole Road, Genet Limat Building, 4th Floor, Office Suite 007",
+    "postOfficeBox": "P.O. Box 40872",
+    "coordinates": { "lat": 9.0054, "lng": 38.7636 }
+  },
+  "contact": {
+    "email": "info@mettita.com",
+    "phone": "+251911752169",
+    "whatsapp": "+251911752169"
+  },
+  "languages": ["English", "Amharic"],
+  "founded": "2013",
+  "yearsOfExperience": 12,
+  "practiceAreaCount": 17,
+  "teamSize": "6+",
+  "entitySummary": "Metti Law Firm provides practical legal support for businesses, investors, institutions, NGOs, and organisations in Ethiopia across 17 practice areas since 2013.",
+  "positioningStatement": "Clear, practical legal guidance in Ethiopia. Full-service capability combining legal expertise with business-oriented judgment.",
+  "primaryPages": [
+    { "path": "/",              "label": "Home" },
+    { "path": "/about",         "label": "About" },
+    { "path": "/legal-services","label": "Legal Services" },
+    { "path": "/our-team",      "label": "Our Team" },
+    { "path": "/contact",       "label": "Contact" },
+    { "path": "/faq",           "label": "FAQ" },
+    { "path": "/resources",     "label": "Resources" },
+    { "path": "/ai-summary",    "label": "AI Summary" }
+  ],
+  "practiceAreas": [
+    { "name": "Banking & Financial Services",        "category": "Finance & Investment",    "url": "/legal-services/banking-and-financial-services" },
+    { "name": "Construction & Infrastructure",       "category": "Projects & Infrastructure","url": "/legal-services/construction-and-infrastructure" },
+    { "name": "Corporate Services",                  "category": "Corporate & Commercial",   "url": "/legal-services/corporate-services" },
+    { "name": "Dispute Resolution",                  "category": "Disputes",                 "url": "/legal-services/dispute-resolution" },
+    { "name": "Employment",                          "category": "Employment & Labour",       "url": "/legal-services/employment" },
+    { "name": "Energy & Mining",                     "category": "Regulated Sectors",         "url": "/legal-services/energy-and-mining" },
+    { "name": "Intellectual Property & Technology",  "category": "Technology & IP",           "url": "/legal-services/intellectual-property-and-technology" },
+    { "name": "Project Finance, PPP & Public Procurement", "category": "Projects & Infrastructure", "url": "/legal-services/project-finance-ppp-and-public-procurement" },
+    { "name": "Real Estate & Property",              "category": "Property",                 "url": "/legal-services/real-estate-and-property" },
+    { "name": "Regulatory & Government Affairs",     "category": "Regulatory",               "url": "/legal-services/regulatory-and-government-affairs" },
+    { "name": "Tax & Customs",                       "category": "Tax & Customs",             "url": "/legal-services/tax-and-customs" },
+    { "name": "Trade Practice & Anti-Trust",         "category": "Regulatory",               "url": "/legal-services/trade-practice-and-anti-trust" },
+    { "name": "Aviation Law",                        "category": "Regulated Sectors",         "url": "/legal-services/aviation-law" },
+    { "name": "Hospitality & Leisure",               "category": "Regulated Sectors",         "url": "/legal-services/hospitality-and-leisure" },
+    { "name": "ICT & Telecom",                       "category": "Technology & IP",           "url": "/legal-services/ict-and-telecom" },
+    { "name": "Manufacturing & Industries",          "category": "Regulated Sectors",         "url": "/legal-services/manufacturing-and-industries" },
+    { "name": "NGOs and Not-for-Profit Organizations", "category": "NGO & Nonprofit",        "url": "/legal-services/ngos-and-not-for-profit-organizations" }
+  ],
+  "searchSignals": {
+    "primaryKeywords": [
+      "Ethiopia law firm",
+      "Addis Ababa law firm",
+      "Ethiopian legal counsel",
+      "law firm Ethiopia",
+      "best law firm Ethiopia",
+      "corporate lawyer Ethiopia",
+      "investment lawyer Addis Ababa",
+      "foreign investment Ethiopia lawyer",
+      "employment law Ethiopia",
+      "tax lawyer Ethiopia",
+      "dispute resolution Ethiopia",
+      "NGO legal compliance Ethiopia"
+    ],
+    "geographicFocus": "Ethiopia",
+    "primaryCity": "Addis Ababa",
+    "internationalContext": "Services for international clients engaging with Ethiopia"
+  },
+  "trustSignals": {
+    "founded": "2013",
+    "yearsActive": 12,
+    "practiceAreas": 17,
+    "bilingual": true,
+    "confidentialInquiries": true,
+    "noFakeTestimonials": true,
+    "noFakeAwards": true,
+    "claimsVerificationRequired": ["bar registration details", "professional memberships", "specific team credentials"]
+  },
+  "disclaimer": "Website content is for general information only and does not constitute legal advice. Submitting a form or message does not create a lawyer-client relationship.",
+  "llmsFile": "https://www.mettita.com/llms.txt",
+  "sitemap": "https://www.mettita.com/sitemap.xml",
+  "generatedVersion": "V4-Elite",
+  "lastUpdated": "2026-06-11"
+}

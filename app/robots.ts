@@ -1,0 +1,38 @@
+export const dynamic = "force-static";
+
+import type { MetadataRoute } from "next";
+import { site } from "@/data/site";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/api/"],
+      },
+      {
+        userAgent: "GPTBot",
+        allow: "/",
+      },
+      {
+        userAgent: "ChatGPT-User",
+        allow: "/",
+      },
+      {
+        userAgent: "Google-Extended",
+        allow: "/",
+      },
+      {
+        userAgent: "anthropic-ai",
+        allow: "/",
+      },
+      {
+        userAgent: "ClaudeBot",
+        allow: "/",
+      },
+    ],
+    sitemap: `${site.domain}/sitemap.xml`,
+    host: "www.mettita.com",
+  };
+}
