@@ -4,11 +4,9 @@ import { site } from "@/data/site";
 export function CTA({
   title = "Discuss Your Legal Matter With Us",
   text = "Share a brief description of your matter and our team will help you identify the next appropriate step.",
-  dark = false,
 }: {
   title?: string;
   text?: string;
-  dark?: boolean;
 }) {
   return (
     <section className="reveal px-4 py-16 sm:px-6 lg:px-8">

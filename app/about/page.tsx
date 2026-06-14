@@ -65,8 +65,8 @@ export default function AboutPage() {
               </p>
               <h2>Our client-centered philosophy</h2>
               <p>
-                Good legal service begins with understanding the client's situation. Before
-                recommending a solution, we seek to understand the relevant facts, the client's
+                Good legal service begins with understanding the client&apos;s situation. Before
+                recommending a solution, we seek to understand the relevant facts, the client&apos;s
                 objectives, the legal risks, and the practical realities surrounding the matter.
               </p>
               <p>

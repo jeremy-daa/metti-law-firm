@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { navItems, services, site } from "@/data/site";
+import { navItems, site } from "@/data/site";
 import { Logo } from "@/components/Logo";
 
 export function Footer() {

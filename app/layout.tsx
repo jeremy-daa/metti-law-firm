@@ -10,6 +10,23 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { CookieConsent } from "@/components/CookieConsent";
 import { legalServiceSchema, localBusinessSchema, websiteSchema } from "@/lib/schema";
 import { site } from "@/data/site";
+import { Cormorant_Garamond, DM_Sans } from "next/font/google";
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
+  display: "swap",
+});
+
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -90,17 +107,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <head>
-        {/* Preload critical Google Fonts (add as self-hosted WOFF2 for production) */}
-        {/* [VERIFY BEFORE LAUNCH: Host Cormorant Garamond and DM Sans locally for best performance] */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
-      </head>
+    <html lang="en" className={`scroll-smooth ${cormorant.variable} ${dmSans.variable}`}>
+      <head />
       <body className="overflow-x-hidden">
         <JsonLd data={[legalServiceSchema(), websiteSchema(), localBusinessSchema()]} />
         <a

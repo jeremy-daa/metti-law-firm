@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatedCounter } from "@/components/AnimatedCounter";
-import { ButtonLink } from "@/components/ButtonLink";
 import { CTA } from "@/components/CTA";
 import { JsonLd } from "@/components/JsonLd";
 import { SectionHeader } from "@/components/SectionHeader";
